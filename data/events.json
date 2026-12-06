@@ -2926,5 +2926,351 @@
     },
     "createdAt": "2026-11-10",
     "updatedAt": "2026-11-10"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-treecko-task-location-list",
+    "name": "木守宮任務（玩家座標清單）",
+    "schedule": {
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
+      "timeNote": "來源未提供活動日期；系統暫定為收錄日起 7 天。",
+      "timeStatus": "estimated"
+    },
+    "regions": [],
+    "locations": [
+      {
+        "name": "木守宮任務點 1",
+        "lat": 51.5569,
+        "lng": -0.6817,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 2",
+        "lat": 51.0411,
+        "lng": -1.5352,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 3",
+        "lat": 51.0492,
+        "lng": -0.195,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 4",
+        "lat": 51.2588,
+        "lng": -0.3741,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 5",
+        "lat": 51.0928,
+        "lng": 0.4082,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 6",
+        "lat": 52.0221,
+        "lng": -1.008,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 7",
+        "lat": 52.2365,
+        "lng": 0.244,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 8",
+        "lat": 52.6849,
+        "lng": -2.6671,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 9",
+        "lat": 52.9431,
+        "lng": -0.6176,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 10",
+        "lat": 52.7997,
+        "lng": -1.4558,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 11",
+        "lat": 53.2709,
+        "lng": -1.0518,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 12",
+        "lat": 52.2718,
+        "lng": -2.0832,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 13",
+        "lat": 53.16804,
+        "lng": -1.308726,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 14",
+        "lat": 52.141,
+        "lng": -0.0498,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 15",
+        "lat": 53.3828,
+        "lng": -2.4001,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 16",
+        "lat": 54.1095,
+        "lng": -1.5818,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 17",
+        "lat": 54.9223,
+        "lng": -1.7236,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 18",
+        "lat": 53.3382,
+        "lng": -2.0544,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 19",
+        "lat": 54.5516,
+        "lng": -5.6018,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 20",
+        "lat": 52.9377,
+        "lng": -3.0917,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "木守宮任務點 21",
+        "lat": 50.7913,
+        "lng": -3.4575,
+        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "玩家留言稱到達一個地點，等地圖載入後即可換下一個地點。",
+      "截圖提供 21 個可辨識的座標。"
+    ],
+    "notes": [
+      "來源未提供地區、任務正式名稱、觸發條件、具體獎勵及活動日期。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "8910670e-a8a5-4140-b5b5-b33dcb189af8"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "來源未提供活動日期；目前使用系統 7 天暫定期。",
+        "地區、任務正式名稱、觸發條件及獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-go-wild-area-global",
+    "name": "Pokémon GO 曠野地帶：全球",
+    "schedule": {
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "timeNote": "截圖標示 11/14–11/15，每日 10:00–18:00，未註明時區；年份依本次處理日期暫列 2026。",
+      "timeStatus": "estimated"
+    },
+    "regions": [
+      "全球"
+    ],
+    "locations": [],
+    "locationStatus": "not_provided",
+    "specialRewards": [
+      {
+        "category": "特殊造型",
+        "name": "穿著夾克的怪力",
+        "shiny": null,
+        "note": "截圖活動圖表標示。"
+      },
+      {
+        "category": "特殊背景",
+        "name": "極巨化帝牙盧卡",
+        "shiny": null,
+        "note": "截圖稱免費團體戰與極巨對戰，成功捕捉後有機會獲得全新特別背卡；11/14 圖表為帝牙盧卡與鋁鋼龍，11/15 為帕路奇亞與鋁鋼龍。"
+      },
+      {
+        "category": "特殊背景",
+        "name": "極巨化帕路奇亞",
+        "shiny": null,
+        "note": "截圖稱免費團體戰與極巨對戰，成功捕捉後有機會獲得全新特別背卡；11/14 圖表為帝牙盧卡與鋁鋼龍，11/15 為帕路奇亞與鋁鋼龍。"
+      },
+      {
+        "category": "特殊背景",
+        "name": "極巨化鋁鋼龍",
+        "shiny": null,
+        "note": "截圖稱免費團體戰與極巨對戰，成功捕捉後有機會獲得全新特別背卡；11/14 圖表為帝牙盧卡與鋁鋼龍，11/15 為帕路奇亞與鋁鋼龍。"
+      }
+    ],
+    "details": [
+      "截圖稱成功解鎖「GO Pass：曠野週」1 級獎勵並領取紫色 T 恤者，可於 11/14 10:00 起搶先獲得「GO Pass：巨大足跡」並免費升級至豪華版，無須先購買曠野週豪華版。",
+      "圖表列出三重團體戰、極巨對戰及每小時輪替的活動主題寶可夢。",
+      "截圖圖表標示穿著夾克的怪力在活動期間可學會空手劈，並列出沙漠蜻蜓的大地之力、巨金怪的彗星拳、自爆磁怪的磁鐵炸彈。"
+    ],
+    "notes": [
+      "來源為社群截圖，自稱引用官方公告。圖片下方顯示「+4」，其餘四張圖片未隨本次 Inbox 提供。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "b1bbb58b-61db-460d-8639-a0a8d121e7ea"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "not_provided",
+      "unresolved": [
+        "來源未標示年份，暫列 2026 年。",
+        "活動時區未提供。"
+      ]
+    },
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-go-wild-area-taipei-community",
+    "name": "曠野地帶：全球・台北社群現場活動",
+    "schedule": {
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "timeNote": "截圖標示 11/14–11/15，每日 10:00–18:00；年份暫列 2026，未另外標示時區。",
+      "timeStatus": "estimated"
+    },
+    "regions": [
+      "台灣",
+      "台北"
+    ],
+    "locations": [
+      {
+        "name": "新光三越台北信義新天地 A11 1F 大門 Pokémon GO 攤位",
+        "lat": null,
+        "lng": null,
+        "note": "台北市信義區松壽路 11 號。",
+        "type": "primary",
+        "coordinateStatus": "not_provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [
+      {
+        "category": "背卡",
+        "name": "駒刀小兵",
+        "shiny": null,
+        "note": "加入社群大使活動，領取限時調查後遇見擁有特別背卡的駒刀小兵。"
+      },
+      {
+        "category": "其他",
+        "name": "付費道具",
+        "shiny": null,
+        "note": "截圖未提供具體品項。"
+      },
+      {
+        "category": "其他",
+        "name": "活動主題明信片",
+        "shiny": null,
+        "note": "台北主會場出示遊戲畫面免費領取。"
+      },
+      {
+        "category": "其他",
+        "name": "活動主題資料夾",
+        "shiny": null,
+        "note": "完成現場指定任務後領取。"
+      }
+    ],
+    "details": [
+      "截圖另列全台新光三越及 SKM Park Outlets 高雄草衙的指定店點服務櫃檯，出示遊戲畫面可獲活動主題明信片。指定店點名單與各店活動日期未完整提供。"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "b1bbb58b-61db-460d-8639-a0a8d121e7ea"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "not_provided",
+      "unresolved": [
+        "來源未標示年份，暫列 2026 年。",
+        "GPS 未提供。",
+        "指定店點名單及各店活動日期未完整提供。"
+      ]
+    },
+    "createdAt": "2026-12-06",
+    "updatedAt": "2026-12-06"
   }
 ]

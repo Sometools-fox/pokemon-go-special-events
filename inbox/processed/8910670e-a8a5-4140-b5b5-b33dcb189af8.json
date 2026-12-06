@@ -11,6 +11,12 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "pending",
-  "uploadedAt": "2026-12-06T06:23:50.570000+00:00"
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-06T06:23:50.570000+00:00",
+  "resolution": {
+    "action": "imported",
+    "eventId": "2026-treecko-task-location-list",
+    "resolvedAt": "2026-12-06",
+    "note": "日期依系統 7 天暫定規則，需使用者確認。"
+  }
 }

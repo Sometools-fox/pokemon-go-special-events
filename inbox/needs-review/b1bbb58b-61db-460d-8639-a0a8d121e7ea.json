@@ -1,0 +1,32 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "b1bbb58b-61db-460d-8639-a0a8d121e7ea",
+  "createdAt": "2026-11-11T09:04:45.483180Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/b1bbb58b-61db-460d-8639-a0a8d121e7ea/22351baf-87ea-4fea-812d-f10b9f15b003.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "needs-review",
+  "uploadedAt": "2026-12-06T06:24:01.407000+00:00",
+  "review": {
+    "reasonCode": "conflicting-date",
+    "reason": "已收錄可確定的全球與台北活動。截圖另列獅子座流星雨 11/14 17:00 至 11/19 23:59，既有流星雨活動每日時段為 17:00–21:00。需要確認截圖為整體日期區間，或每日時段更新。",
+    "candidateEventIds": [
+      "2026-2027-minior-meteor-showers"
+    ],
+    "partialEventIds": [
+      "2026-go-wild-area-global",
+      "2026-go-wild-area-taipei-community"
+    ],
+    "suggestedAction": "確認是否只在獅子座段落補記整體區間至 11/19 23:59，並保留既有每日 17:00–21:00；或提供更正後的每日時段。",
+    "notes": [
+      "截圖亦提及新北大都會公園 RUN 30 11/14–11/15，與既有 Pokémon RUN 新北場日期一致。",
+      "截圖的年份依處理日暫列 2026，需使用者確認。"
+    ]
+  }
+}

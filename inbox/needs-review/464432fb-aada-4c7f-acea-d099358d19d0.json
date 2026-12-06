@@ -1,0 +1,66 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "464432fb-aada-4c7f-acea-d099358d19d0",
+  "createdAt": "2026-12-06T06:23:28.595027Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/464432fb-aada-4c7f-acea-d099358d19d0/457ffa18-6c42-46fe-b83a-1f871625c6dc.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "needs-review",
+  "uploadedAt": "2026-12-06T06:23:50.508000+00:00",
+  "review": {
+    "reasonCode": "insufficient-identity",
+    "reason": "截圖包含好友介面與山形座標留言，未說明這五個點對應的活動、任務或獎勵，無法可靠建立活動身分。",
+    "extracted": {
+      "region": "日本山形（留言標示山形 Yamagata）",
+      "locations": [
+        {
+          "name": "山形座標點 1",
+          "lat": 38.072713,
+          "lng": 139.73128,
+          "note": "依截圖原順序，來源未提供地點正式名稱。",
+          "type": "primary",
+          "coordinateStatus": "provided"
+        },
+        {
+          "name": "山形座標點 2",
+          "lat": 38.611083,
+          "lng": 140.169653,
+          "note": "依截圖原順序，來源未提供地點正式名稱。",
+          "type": "additional",
+          "coordinateStatus": "provided"
+        },
+        {
+          "name": "山形座標點 3",
+          "lat": 38.363842,
+          "lng": 140.26637,
+          "note": "依截圖原順序，來源未提供地點正式名稱。",
+          "type": "additional",
+          "coordinateStatus": "provided"
+        },
+        {
+          "name": "山形座標點 4",
+          "lat": 38.721151,
+          "lng": 139.684635,
+          "note": "依截圖原順序，來源未提供地點正式名稱。",
+          "type": "additional",
+          "coordinateStatus": "provided"
+        },
+        {
+          "name": "山形座標點 5",
+          "lat": 38.248477,
+          "lng": 140.325854,
+          "note": "依截圖原順序，來源未提供地點正式名稱。",
+          "type": "additional",
+          "coordinateStatus": "provided"
+        }
+      ]
+    },
+    "suggestedAction": "請指定這五個點的用途或要加入的既有活動，亦可忽略。"
+  }
+}

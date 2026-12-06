@@ -1,0 +1,159 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "b3fd3000-babf-46ed-82b5-d45cd5eab0d3",
+  "createdAt": "2026-12-02T02:06:17.620003Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/b3fd3000-babf-46ed-82b5-d45cd5eab0d3/b150642e-4332-4bf1-b392-0650f4ea72f5.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "needs-review",
+  "uploadedAt": "2026-12-06T06:23:55.827000+00:00",
+  "review": {
+    "reasonCode": "ambiguous-structure",
+    "reason": "截圖列仙台拉普拉斯與墨西哥摔角鷹人兩個免費 GO 集章背卡活動，均標示 2026/11/03～無效期。無效期的原文意思及網站所需的結束日期無法安全確定。",
+    "extractedEvents": [
+      {
+        "name": "日本仙台 GO 集章",
+        "startDate": "2026-11-03",
+        "endDateText": "無效期",
+        "reward": "拉普拉斯背卡",
+        "locations": [
+          {
+            "name": "仙台集章點 1",
+            "lat": 38.2529,
+            "lng": 140.8565,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "primary",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 2",
+            "lat": 38.2653,
+            "lng": 140.8656,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 3",
+            "lat": 38.3028,
+            "lng": 140.9883,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 4",
+            "lat": 38.2587,
+            "lng": 140.879,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 5",
+            "lat": 38.4214,
+            "lng": 141.3053,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 6",
+            "lat": 38.0024,
+            "lng": 140.6171,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 7",
+            "lat": 38.3697,
+            "lng": 141.0628,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "仙台集章點 8",
+            "lat": 38.2254,
+            "lng": 140.727,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          }
+        ]
+      },
+      {
+        "name": "墨西哥 GO 集章",
+        "startDate": "2026-11-03",
+        "endDateText": "無效期",
+        "reward": "摔角鷹人背卡",
+        "locations": [
+          {
+            "name": "墨西哥集章點 1",
+            "lat": 19.435,
+            "lng": -99.1413,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "primary",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 2",
+            "lat": 19.4325,
+            "lng": -99.132,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 3",
+            "lat": 19.4259,
+            "lng": -99.1858,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 4",
+            "lat": 19.4251,
+            "lng": -99.1716,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 5",
+            "lat": 19.3491,
+            "lng": -99.1635,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 6",
+            "lat": 19.4158,
+            "lng": -99.196,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          },
+          {
+            "name": "墨西哥集章點 7",
+            "lat": 19.3778,
+            "lng": -99.1791,
+            "note": "依截圖原順序，來源未提供地點正式名稱。",
+            "type": "additional",
+            "coordinateStatus": "provided"
+          }
+        ]
+      }
+    ],
+    "suggestedAction": "請確認是否表示無期限，並指定暫定結束日期。墨西哥最下方另一筆座標被介面遮住，先保留七筆完整座標。"
+  }
+}
