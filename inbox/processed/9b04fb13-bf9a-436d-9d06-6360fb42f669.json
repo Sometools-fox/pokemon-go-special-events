@@ -11,6 +11,13 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "pending",
-  "uploadedAt": "2026-12-07T00:16:30.080000+00:00"
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-07T00:16:30.080000+00:00",
+  "resolution": {
+    "action": "imported",
+    "eventIds": [
+      "2026-ana-blue-pokemon-jet-phase3"
+    ],
+    "resolvedAt": "2026-12-09"
+  }
 }

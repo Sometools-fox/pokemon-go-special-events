@@ -3272,5 +3272,517 @@
     },
     "createdAt": "2026-12-06",
     "updatedAt": "2026-12-06"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-melbourne",
+    "name": "夏日飛濺「一起探索」：墨爾本",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "墨爾本"
+    ],
+    "locations": [
+      {
+        "name": "墨爾本限時調查補給站 1",
+        "lat": -37.814816,
+        "lng": 144.9664,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 2",
+        "lat": -37.8163,
+        "lng": 144.9689,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 3",
+        "lat": -37.818228,
+        "lng": 144.9675,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 4",
+        "lat": -37.8202,
+        "lng": 144.96483,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 5",
+        "lat": -37.810071,
+        "lng": 144.9641,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 6",
+        "lat": -37.82404,
+        "lng": 144.95621,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 7",
+        "lat": -37.818985,
+        "lng": 144.9537,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "墨爾本限時調查補給站 8",
+        "lat": -37.817891,
+        "lng": 144.9498,
+        "note": "截圖未提供補給站正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-buenos-aires",
+    "name": "夏日飛濺「一起探索」：布宜諾斯艾利斯",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "布宜諾斯艾利斯"
+    ],
+    "locations": [
+      {
+        "name": "布宜諾斯艾利斯活動範圍",
+        "lat": null,
+        "lng": null,
+        "note": "來源提及此城市，未提供指定站點與 GPS。",
+        "type": "primary",
+        "coordinateStatus": "not_provided"
+      }
+    ],
+    "locationStatus": "partial",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "not_provided",
+      "unresolved": [
+        "指定活動站點與 GPS 未提供。",
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-rio-de-janeiro",
+    "name": "夏日飛濺「一起探索」：里約熱內盧",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "里約熱內盧"
+    ],
+    "locations": [
+      {
+        "name": "里約熱內盧活動範圍",
+        "lat": null,
+        "lng": null,
+        "note": "來源提及此城市，未提供指定站點與 GPS。",
+        "type": "primary",
+        "coordinateStatus": "not_provided"
+      }
+    ],
+    "locationStatus": "partial",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "not_provided",
+      "unresolved": [
+        "指定活動站點與 GPS 未提供。",
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-santiago",
+    "name": "夏日飛濺「一起探索」：智利聖地牙哥",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "智利",
+      "聖地牙哥"
+    ],
+    "locations": [
+      {
+        "name": "智利聖地牙哥活動範圍",
+        "lat": null,
+        "lng": null,
+        "note": "來源提及此城市，未提供指定站點與 GPS。",
+        "type": "primary",
+        "coordinateStatus": "not_provided"
+      }
+    ],
+    "locationStatus": "partial",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "not_provided",
+      "unresolved": [
+        "指定活動站點與 GPS 未提供。",
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-ana-blue-pokemon-jet-phase3",
+    "name": "ANA × Pokémon GO「寶可夢噴射機 藍色」第三彈",
+    "schedule": {
+      "startDate": "2026-12-11",
+      "endDate": "2027-08-31",
+      "timeNote": "日本時間 2026/12/11 13:00 至 2027/8/31 20:00；台灣時間 12/11 12:00 至 8/31 19:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "日本",
+      "愛知縣",
+      "石川縣",
+      "廣島縣",
+      "岡山縣",
+      "大阪",
+      "兵庫縣"
+    ],
+    "locations": [
+      {
+        "name": "中部國際機場",
+        "lat": 34.8596,
+        "lng": 136.81645,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "能登機場",
+        "lat": 37.2955,
+        "lng": 136.9572,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "廣島機場",
+        "lat": 34.44,
+        "lng": 132.9201,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "岡山機場",
+        "lat": 34.7604,
+        "lng": 133.8533,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "伊丹機場",
+        "lat": 34.7913,
+        "lng": 135.4419,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "關西國際機場",
+        "lat": 34.4356,
+        "lng": 135.2436,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "神戶機場",
+        "lat": 34.6372,
+        "lng": 135.2285,
+        "note": "指定機場參考座標，實際活動道館位置需於活動當日確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [
+      {
+        "category": "特殊背景",
+        "name": "傑尼龜・特殊地點背景",
+        "shiny": null,
+        "note": "截圖列出限定傑尼龜團體戰與特殊地點背景，未提供背景正式名稱或取得機率。"
+      }
+    ],
+    "details": [
+      "慶祝寶可夢 30 週年與「寶可夢噴射機 藍色（ポケモンジェット 青）」啟航，日本七座指定機場舉辦限定團體戰及限時調查。",
+      "活動期間前往指定機場可領取特別限時調查，完成後獲得活動主題寶可夢相遇獎勵。",
+      "第三彈每位訓練家只能在其中一座指定機場領取一次限時調查。",
+      "限時調查領取後三天到期，須在期限內完成。",
+      "曾領取第一彈或第二彈的限時調查者仍可參與第三彈。"
+    ],
+    "notes": [],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "9b04fb13-bf9a-436d-9d06-6360fb42f669"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "機場座標為來源參考位置，實際活動道館位置待活動當日確認。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-heatran-player-raid-report-dec-09",
+    "name": "席多藍恩團體戰（玩家回報）",
+    "schedule": {
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "timeNote": "來源未提供活動日期；系統暫定為收錄日起 7 天。",
+      "timeStatus": "estimated"
+    },
+    "regions": [],
+    "locations": [
+      {
+        "name": "玩家回報團體戰座標",
+        "lat": -41.28893,
+        "lng": 174.76479,
+        "note": "來源未提供地點正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "玩家貼文稱席多藍恩與其他傳說寶可夢開始出現，附席多藍恩捕捉畫面與一個座標。",
+      "其他傳說寶可夢種類與團體戰完整安排未提供。"
+    ],
+    "notes": [
+      "來源為玩家即時回報，未提供活動正式名稱、地區、起訖日期或特殊背景資訊。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "a5618084-0ce5-4924-8e82-71559906c078"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "來源未提供活動日期；目前使用系統 7 天暫定期。",
+        "活動正式名稱、地區與團體戰完整安排未提供。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-pikachu-indonesia-journey-december",
+    "name": "皮卡丘的印尼之旅：2026",
+    "schedule": {
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-20",
+      "timeNote": "印尼時間 10:00–20:00；台灣時間 11:00–21:00（依截圖，未細分印尼不同地區時區）。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "印尼"
+    ],
+    "locations": [
+      {
+        "name": "雅加達中央公園購物中心活動點 1",
+        "lat": -6.1763,
+        "lng": 106.7914,
+        "note": "來源列官方活動中心座標；團體戰限 Central Park Mall 1 & 2 現場。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "雅加達中央公園購物中心活動點 2",
+        "lat": -6.1761,
+        "lng": 106.7916,
+        "note": "來源未明確對應各座標與館別。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "partial",
+    "specialRewards": [
+      {
+        "category": "特殊造型",
+        "name": "穿著蠟染襯衫的皮卡丘",
+        "shiny": true,
+        "note": "印尼全境野外與限時調查；來源以 ✨ 標示，機率未提供。"
+      },
+      {
+        "category": "特殊造型",
+        "name": "氣球皮卡丘",
+        "shiny": true,
+        "note": "誘餌模組吸引，依截圖。"
+      },
+      {
+        "category": "背卡",
+        "name": "蠟染襯衫皮卡丘・雅加達限定背卡",
+        "shiny": true,
+        "note": "Central Park Mall 1 & 2 現場團體戰，背卡隨機取得。"
+      },
+      {
+        "category": "其他",
+        "name": "美錄坦",
+        "shiny": null,
+        "note": "限時調查獎勵。"
+      },
+      {
+        "category": "其他",
+        "name": "高級對戰入場券",
+        "shiny": null,
+        "note": "限時調查獎勵。"
+      }
+    ],
+    "details": [
+      "印尼全境可參與野外遭遇、限時調查及田野調查；團體戰限雅加達 Central Park Mall 1 & 2 活動現場。",
+      "野外清單：蠟染襯衫皮卡丘、伊布、妙蛙種子、小火龍、傑尼龜、胖丁、走路草、可達鴨、卡比獸、迷你龍。",
+      "誘餌模組清單：巴大蝶、比比鳥、氣球皮卡丘、霸王花、喵喵、大食花、小火馬、呆呆獸、耿鬼、大鉗蟹、寶石海星。",
+      "限時調查提供特定關都寶可夢相遇、蠟染襯衫皮卡丘、美錄坦、XP 與高級對戰入場券。",
+      "田野調查提供活動主題寶可夢，捕捉皮卡丘與伊布可獲三倍糖果。",
+      "現場團體戰清單：蠟染襯衫皮卡丘、風速狗、椰蛋樹、暴鯉龍。",
+      "誘餌模組持續兩小時、拍照驚喜、異色率提高、空中氣球每小時一次。",
+      "同場實體展覽包括寶可夢見面會、燈飾展及 Nintendo Switch 試玩體驗。"
+    ],
+    "notes": [
+      "時間與內容依使用者提供的社群截圖。全境活動範圍與雅加達現場團體戰限制依來源分別標記。",
+      "截圖另附 Google Drive GPX 分享連結；本次未取得該資料夾內檔案，僅收錄截圖中的兩個座標。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "f1dd7384-caeb-4a79-bb3c-c58aa045cefb"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "partial",
+      "unresolved": [
+        "印尼不同地區適用時區未細分。",
+        "兩個活動點與商場館別未逐一對應。"
+      ]
+    },
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
   }
 ]

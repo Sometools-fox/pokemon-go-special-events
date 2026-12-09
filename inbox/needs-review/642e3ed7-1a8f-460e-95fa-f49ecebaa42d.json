@@ -1,0 +1,53 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d",
+  "createdAt": "2026-12-08T00:54:05.561890Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/642e3ed7-1a8f-460e-95fa-f49ecebaa42d/6210f99e-20ea-4fa7-a7df-344ed4f4c5df.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "needs-review",
+  "uploadedAt": "2026-12-09T13:57:59.464000+00:00",
+  "review": {
+    "reasonCode": "conflicting-location",
+    "reason": "截圖正文稱僅墨爾本、布宜諾斯艾利斯、里約熱內盧、智利聖地牙哥可參加，稍後又列紐西蘭、雪梨與巴西座標，適用城市範圍互相矛盾。已先收錄正文四城市及墨爾本八個明確站點，額外三點尚未指派活動。",
+    "partialEventIds": [
+      "2026-summer-splash-explore-melbourne",
+      "2026-summer-splash-explore-buenos-aires",
+      "2026-summer-splash-explore-rio-de-janeiro",
+      "2026-summer-splash-explore-santiago"
+    ],
+    "extractedLocations": [
+      {
+        "name": "紐西蘭（來源標示）",
+        "lat": -36.852095,
+        "lng": 174.7631,
+        "note": "",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "雪梨（來源標示）",
+        "lat": -33.8624,
+        "lng": 151.2107,
+        "note": "",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "巴西（來源標示）",
+        "lat": -23.5512,
+        "lng": -46.6584,
+        "note": "",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "suggestedAction": "請確認是否為紐西蘭、雪梨與巴西座標各自新增場次，或指定它們應加入的既有活動。亦可忽略額外三點。"
+  }
+}

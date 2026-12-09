@@ -11,6 +11,13 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "pending",
-  "uploadedAt": "2026-12-09T13:57:56.485000+00:00"
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-09T13:57:56.485000+00:00",
+  "resolution": {
+    "action": "imported",
+    "eventIds": [
+      "2026-pikachu-indonesia-journey-december"
+    ],
+    "resolvedAt": "2026-12-09"
+  }
 }
