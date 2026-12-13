@@ -11,7 +11,7 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "needs-review",
+  "importStatus": "processed",
   "uploadedAt": "2026-12-10T23:52:39.575000+00:00",
   "review": {
     "reasonCode": "other",
@@ -32,5 +32,14 @@
         ]
       }
     ]
+  },
+  "resolution": {
+    "action": "user_confirmed_update",
+    "eventId": "2026-fukushima-background-pikachu",
+    "resolvedAt": "2026-12-13",
+    "ignoredFields": [
+      "截圖末行被遮住的座標"
+    ],
+    "note": "使用者確認採用 2026/12/13–12/19 暫定日期，並忽略被遮住的末行座標。已收錄 26 筆完整座標。"
   }
 }

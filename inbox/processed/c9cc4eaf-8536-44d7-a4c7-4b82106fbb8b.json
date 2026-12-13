@@ -14,9 +14,9 @@
   "importStatus": "processed",
   "uploadedAt": "2026-12-10T23:52:39.636000+00:00",
   "resolution": {
-    "action": "imported",
+    "action": "user_confirmed_update",
     "eventId": "2026-fukushima-background-pikachu",
     "resolvedAt": "2026-12-13",
-    "note": "與同批座標截圖合併建立玩家分享活動；日期依系統七天暫定規則。"
+    "note": "使用者確認採用 2026/12/13–12/19 暫定日期。"
   }
 }
