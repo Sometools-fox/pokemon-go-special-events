@@ -11,7 +11,7 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "needs-review",
+  "importStatus": "processed",
   "uploadedAt": "2026-12-09T13:57:59.464000+00:00",
   "review": {
     "reasonCode": "conflicting-location",
@@ -49,5 +49,19 @@
       }
     ],
     "suggestedAction": "請確認是否為紐西蘭、雪梨與巴西座標各自新增場次，或指定它們應加入的既有活動。亦可忽略額外三點。"
+  },
+  "resolution": {
+    "action": "user_confirmed_new",
+    "eventIds": [
+      "2026-summer-splash-explore-melbourne",
+      "2026-summer-splash-explore-buenos-aires",
+      "2026-summer-splash-explore-rio-de-janeiro",
+      "2026-summer-splash-explore-santiago",
+      "2026-summer-splash-explore-new-zealand",
+      "2026-summer-splash-explore-sydney",
+      "2026-summer-splash-explore-brazil"
+    ],
+    "resolvedAt": "2026-12-13",
+    "note": "使用者確認紐西蘭、雪梨與巴西三個額外座標各自另增場次。"
   }
 }

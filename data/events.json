@@ -3650,7 +3650,7 @@
     "schedule": {
       "startDate": "2026-12-09",
       "endDate": "2026-12-15",
-      "timeNote": "來源未提供活動日期；系統暫定為收錄日起 7 天。",
+      "timeNote": "來源未提供活動日期；系統暫定為 2026/12/9–12/15，使用者於 2026/12/13 確認採用此日期。",
       "timeStatus": "estimated"
     },
     "regions": [],
@@ -3671,7 +3671,8 @@
       "其他傳說寶可夢種類與團體戰完整安排未提供。"
     ],
     "notes": [
-      "來源為玩家即時回報，未提供活動正式名稱、地區、起訖日期或特殊背景資訊。"
+      "來源為玩家即時回報，未提供活動正式名稱、地區、起訖日期或特殊背景資訊。",
+      "使用者於 2026/12/13 確認採用 2026/12/9–12/15 暫定日期。"
     ],
     "sources": [
       {
@@ -3683,12 +3684,11 @@
     "dataQuality": {
       "gpsStatus": "complete",
       "unresolved": [
-        "來源未提供活動日期；目前使用系統 7 天暫定期。",
         "活動正式名稱、地區與團體戰完整安排未提供。"
       ]
     },
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-13"
   },
   {
     "schemaVersion": 2,
@@ -3784,5 +3784,158 @@
     },
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-new-zealand",
+    "name": "夏日飛濺「一起探索」：紐西蘭",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "紐西蘭"
+    ],
+    "locations": [
+      {
+        "name": "紐西蘭活動參考座標",
+        "lat": -36.852095,
+        "lng": 174.7631,
+        "note": "使用者於 2026/12/13 確認另增場次。來源未提供補給站正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。使用者於 2026/12/13 確認此額外座標另增場次，日期與任務說明沿用同一活動。",
+      "截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-sydney",
+    "name": "夏日飛濺「一起探索」：雪梨",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "雪梨"
+    ],
+    "locations": [
+      {
+        "name": "雪梨活動參考座標",
+        "lat": -33.8624,
+        "lng": 151.2107,
+        "note": "使用者於 2026/12/13 確認另增場次。來源未提供補給站正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。使用者於 2026/12/13 確認此額外座標另增場次，日期與任務說明沿用同一活動。",
+      "截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-summer-splash-explore-brazil",
+    "name": "夏日飛濺「一起探索」：巴西",
+    "schedule": {
+      "startDate": "2026-12-07",
+      "endDate": "2027-01-31",
+      "timeNote": "2026/12/7 當地時間 10:00 起，至 2027/1/31 當地時間 20:00。",
+      "timeStatus": "provided"
+    },
+    "regions": [
+      "巴西"
+    ],
+    "locations": [
+      {
+        "name": "巴西活動參考座標",
+        "lat": -23.5512,
+        "lng": -46.6584,
+        "note": "使用者於 2026/12/13 確認另增場次。來源未提供補給站正式名稱。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "provided",
+    "specialRewards": [],
+    "details": [
+      "本地活動「夏日飛濺」限時調查「一起探索」。",
+      "轉動指定道館與寶可補給站的照片圓盤以完成任務。",
+      "參與活動的寶可補給站下方有光跡可供辨識。",
+      "此調查與四階段限時調查不同，各城市參與的寶可補給站不同。"
+    ],
+    "notes": [
+      "來源為轉傳社群截圖。使用者於 2026/12/13 確認此額外座標另增場次，日期與任務說明沿用同一活動。",
+      "截圖未列出限時調查獎勵。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "642e3ed7-1a8f-460e-95fa-f49ecebaa42d"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "complete",
+      "unresolved": [
+        "限時調查獎勵未提供。"
+      ]
+    },
+    "createdAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
   }
 ]

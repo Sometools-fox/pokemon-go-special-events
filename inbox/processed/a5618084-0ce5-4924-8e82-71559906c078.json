@@ -14,11 +14,11 @@
   "importStatus": "processed",
   "uploadedAt": "2026-12-09T13:57:59.383000+00:00",
   "resolution": {
-    "action": "imported",
+    "action": "user_confirmed_update",
     "eventIds": [
       "2026-heatran-player-raid-report-dec-09"
     ],
-    "resolvedAt": "2026-12-09",
-    "note": "日期依系統七天暫定規則，需使用者確認。"
+    "resolvedAt": "2026-12-13",
+    "note": "使用者確認採用 2026/12/9–12/15 暫定日期；日期來源仍為系統暫定。"
   }
 }
