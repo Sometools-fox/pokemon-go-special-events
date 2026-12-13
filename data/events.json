@@ -3937,5 +3937,269 @@
     },
     "createdAt": "2026-12-13",
     "updatedAt": "2026-12-13"
+  },
+  {
+    "schemaVersion": 2,
+    "id": "2026-fukushima-background-pikachu",
+    "name": "福島背景皮卡丘（玩家分享）",
+    "schedule": {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "timeNote": "來源未提供活動日期；系統暫定為收錄日起 7 天。",
+      "timeStatus": "estimated"
+    },
+    "regions": [
+      "福島"
+    ],
+    "locations": [
+      {
+        "name": "福島背景皮卡丘參考點 1",
+        "lat": 37.56046,
+        "lng": 139.821186,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "primary",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 2",
+        "lat": 37.455169,
+        "lng": 139.840297,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 3",
+        "lat": 37.4611451,
+        "lng": 139.927446,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 4",
+        "lat": 37.760799,
+        "lng": 140.691402,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 5",
+        "lat": 37.80441,
+        "lng": 140.41091,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 6",
+        "lat": 37.093175,
+        "lng": 140.529749,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 7",
+        "lat": 37.45745,
+        "lng": 141.02692,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 8",
+        "lat": 37.262128,
+        "lng": 140.547538,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 9",
+        "lat": 37.23297,
+        "lng": 141.0018,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 10",
+        "lat": 37.6981559,
+        "lng": 140.7355072,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 11",
+        "lat": 37.5380773,
+        "lng": 140.1075826,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 12",
+        "lat": 37.1073143,
+        "lng": 140.9932609,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 13",
+        "lat": 37.251117,
+        "lng": 140.347153,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 14",
+        "lat": 37.6676761,
+        "lng": 140.5767643,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 15",
+        "lat": 37.3294614,
+        "lng": 140.8216445,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 16",
+        "lat": 37.656148,
+        "lng": 140.089446,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 17",
+        "lat": 37.396784,
+        "lng": 140.35612,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 18",
+        "lat": 37.872639,
+        "lng": 140.546861,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 19",
+        "lat": 37.4433,
+        "lng": 140.49124,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 20",
+        "lat": 37.2057153,
+        "lng": 139.7778171,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 21",
+        "lat": 37.6357644,
+        "lng": 140.9830484,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 22",
+        "lat": 37.4964003,
+        "lng": 141.0009161,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 23",
+        "lat": 37.2501398,
+        "lng": 140.9976004,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 24",
+        "lat": 37.593347,
+        "lng": 140.464001,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 25",
+        "lat": 37.1399,
+        "lng": 140.15467,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "福島背景皮卡丘參考點 26",
+        "lat": 37.8787392,
+        "lng": 140.9250426,
+        "note": "依座標回覆截圖原順序。來源未提供補給站或道館正式名稱，實際取得條件待確認。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      }
+    ],
+    "locationStatus": "partial",
+    "specialRewards": [
+      {
+        "category": "背卡",
+        "name": "福島背景皮卡丘",
+        "shiny": null,
+        "note": "原貼文稱「福島皮卡」，圖片顯示湖泊與山景背景。背景正式名稱、取得條件與異色文字說明未提供。"
+      }
+    ],
+    "details": [
+      "原貼文詢問福島皮卡丘的座標，並附皮卡丘背景畫面。",
+      "另一張截圖為座標留言，26 筆可完整辨識。",
+      "兩張截圖的反應數均為 20，貼文與留言時間均顯示 7 小時，依同批提供與畫面內容判斷合併為同一份玩家分享。"
+    ],
+    "notes": [
+      "來源為玩家提問與座標回覆，未提供正式活動公告或取得流程。",
+      "座標截圖末行被留言輸入介面遮住，未收錄該筆。"
+    ],
+    "sources": [
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "c9cc4eaf-8536-44d7-a4c7-4b82106fbb8b"
+      },
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "f1d56328-4578-4695-9b72-019238890f76"
+      }
+    ],
+    "dataQuality": {
+      "gpsStatus": "partial",
+      "unresolved": [
+        "來源未提供活動日期；目前使用系統 7 天暫定期。",
+        "正式活動名稱、取得條件與背景正式名稱未提供。",
+        "座標截圖末行被介面遮擋，待使用者補充或確認忽略。"
+      ]
+    },
+    "createdAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
   }
 ]

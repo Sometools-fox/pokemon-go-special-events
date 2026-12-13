@@ -1,0 +1,36 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "f1d56328-4578-4695-9b72-019238890f76",
+  "createdAt": "2026-12-10T23:47:11.076539Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/f1d56328-4578-4695-9b72-019238890f76/ffc7843d-f3be-4b17-9071-7a1742343d6a.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "needs-review",
+  "uploadedAt": "2026-12-10T23:52:39.575000+00:00",
+  "review": {
+    "reasonCode": "other",
+    "reason": "已將 26 筆完整可讀座標合併至福島背景皮卡丘活動。截圖末行被留言輸入介面遮住，低於 80% 判讀門檻，未猜測該筆座標。",
+    "partialEventIds": [
+      "2026-fukushima-background-pikachu"
+    ],
+    "suggestedAction": "請提供最後一筆完整座標，或確認忽略被遮住的末行。",
+    "unreadableFields": [
+      {
+        "field": "末行座標",
+        "confidenceApprox": 0.4,
+        "candidateReadings": [],
+        "options": [
+          "補充完整座標",
+          "忽略",
+          "暫緩"
+        ]
+      }
+    ]
+  }
+}

@@ -11,6 +11,12 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "pending",
-  "uploadedAt": "2026-12-10T23:52:39.636000+00:00"
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-10T23:52:39.636000+00:00",
+  "resolution": {
+    "action": "imported",
+    "eventId": "2026-fukushima-background-pikachu",
+    "resolvedAt": "2026-12-13",
+    "note": "與同批座標截圖合併建立玩家分享活動；日期依系統七天暫定規則。"
+  }
 }
