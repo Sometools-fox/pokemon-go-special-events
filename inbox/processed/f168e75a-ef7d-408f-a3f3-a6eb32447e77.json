@@ -17,7 +17,7 @@
     "action": "updated",
     "eventId": "2026-treecko-task-location-list",
     "resolvedAt": "2026-12-16",
-    "note": "以本次 27 點清單更新參考座標，依鄰近位置對應補充留言中的四筆更正。",
+    "note": "以本次 27 點清單更新參考座標，依鄰近位置對應補充留言中的四筆更正。使用者已確認沿用 2026/12/6 為暫定開始日。",
     "previousLocationCount": 21,
     "locationCount": 27,
     "coordinateCorrections": [
