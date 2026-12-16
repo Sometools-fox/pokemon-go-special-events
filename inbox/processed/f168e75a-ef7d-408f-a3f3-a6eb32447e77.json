@@ -1,0 +1,74 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "f168e75a-ef7d-408f-a3f3-a6eb32447e77",
+  "createdAt": "2026-12-15T23:51:19.503643Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/f168e75a-ef7d-408f-a3f3-a6eb32447e77/a083c847-d194-49cf-87a7-693181842a4c.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-16T01:55:07.742000+00:00",
+  "resolution": {
+    "action": "updated",
+    "eventId": "2026-treecko-task-location-list",
+    "resolvedAt": "2026-12-16",
+    "note": "以本次 27 點清單更新參考座標，依鄰近位置對應補充留言中的四筆更正。",
+    "previousLocationCount": 21,
+    "locationCount": 27,
+    "coordinateCorrections": [
+      {
+        "index": 18,
+        "original": {
+          "lat": 52.812741,
+          "lng": -1.472758
+        },
+        "corrected": {
+          "lat": 52.801233,
+          "lng": -1.454738
+        },
+        "mappingBasis": "按補充留言的正確座標與原清單鄰近位置對應"
+      },
+      {
+        "index": 24,
+        "original": {
+          "lat": 54.11941,
+          "lng": -1.578651
+        },
+        "corrected": {
+          "lat": 54.109752,
+          "lng": -1.581951
+        },
+        "mappingBasis": "按補充留言的正確座標與原清單鄰近位置對應"
+      },
+      {
+        "index": 26,
+        "original": {
+          "lat": 53.353815,
+          "lng": -2.054405
+        },
+        "corrected": {
+          "lat": 53.338153,
+          "lng": -2.054825
+        },
+        "mappingBasis": "按補充留言的正確座標與原清單鄰近位置對應"
+      },
+      {
+        "index": 27,
+        "original": {
+          "lat": 54.568969,
+          "lng": -5.6563385
+        },
+        "corrected": {
+          "lat": 54.551647,
+          "lng": -5.602685
+        },
+        "mappingBasis": "按補充留言的正確座標與原清單鄰近位置對應"
+      }
+    ]
+  }
+}

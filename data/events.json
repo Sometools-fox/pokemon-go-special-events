@@ -2930,209 +2930,288 @@
   {
     "schemaVersion": 2,
     "id": "2026-treecko-task-location-list",
-    "name": "木守宮任務（玩家座標清單）",
+    "name": "英國木守宮任務（National Trust 玩家座標清單）",
     "schedule": {
       "startDate": "2026-12-06",
-      "endDate": "2026-12-12",
-      "timeNote": "來源未提供活動日期；系統暫定為收錄日起 7 天。",
+      "endDate": "2026-12-31",
+      "timeNote": "玩家貼文稱 31/12 停止領取任務，年份依本次處理日暫列 2026。來源未提供開始日期，沿用首次收錄的系統暫定日 2026/12/6。每日時段與領取後完成期限未提供。",
       "timeStatus": "estimated"
     },
-    "regions": [],
+    "regions": [
+      "英國"
+    ],
     "locations": [
       {
-        "name": "木守宮任務點 1",
-        "lat": 51.5569,
-        "lng": -0.6817,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 1",
+        "lat": 50.791373,
+        "lng": -3.453604,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "primary",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 2",
-        "lat": 51.0411,
-        "lng": -1.5352,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 2",
+        "lat": 50.810905,
+        "lng": -2.031706,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 3",
-        "lat": 51.0492,
-        "lng": -0.195,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 3",
+        "lat": 51.414546,
+        "lng": -2.119912,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 4",
-        "lat": 51.2588,
-        "lng": -0.3741,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 4",
+        "lat": 51.105004,
+        "lng": -2.321244,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 5",
-        "lat": 51.0928,
-        "lng": 0.4082,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 5",
+        "lat": 50.217163,
+        "lng": -5.033812,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 6",
-        "lat": 52.0221,
-        "lng": -1.008,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 6",
+        "lat": 51.441718,
+        "lng": -2.718314,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 7",
-        "lat": 52.2365,
-        "lng": 0.244,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 7",
+        "lat": 52.934659,
+        "lng": -3.085656,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 8",
+        "name": "英國木守宮任務點 8",
+        "lat": 51.561594,
+        "lng": -3.028114,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 9",
+        "lat": 51.557183,
+        "lng": -0.681231,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 10",
+        "lat": 51.041525,
+        "lng": -1.5361419,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 11",
+        "lat": 51.050599,
+        "lng": -0.198384,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 12",
+        "lat": 51.257601,
+        "lng": -0.37351,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 13",
+        "lat": 51.093796,
+        "lng": 0.406936,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 14",
+        "lat": 52.022156,
+        "lng": -1.007848,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 15",
+        "lat": 52.23721,
+        "lng": 0.239504,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
+        "type": "additional",
+        "coordinateStatus": "provided"
+      },
+      {
+        "name": "英國木守宮任務點 16",
         "lat": 52.6849,
-        "lng": -2.6671,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "lng": -2.667045,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 9",
-        "lat": 52.9431,
-        "lng": -0.6176,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 17",
+        "lat": 52.946383,
+        "lng": -0.616848,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 10",
-        "lat": 52.7997,
-        "lng": -1.4558,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 18",
+        "lat": 52.801233,
+        "lng": -1.454738,
+        "note": "採用截圖補充留言列出的更正座標；原清單座標為 52.812741,-1.472758。依鄰近位置對應原清單第 18 筆。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 11",
-        "lat": 53.2709,
-        "lng": -1.0518,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 19",
+        "lat": 53.269652,
+        "lng": -1.062225,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 12",
-        "lat": 52.2718,
-        "lng": -2.0832,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 20",
+        "lat": 52.271808,
+        "lng": -2.083218,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 13",
-        "lat": 53.16804,
-        "lng": -1.308726,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 21",
+        "lat": 53.166997,
+        "lng": -1.310023,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 14",
-        "lat": 52.141,
-        "lng": -0.0498,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 22",
+        "lat": 52.141087,
+        "lng": -0.049751,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 15",
-        "lat": 53.3828,
-        "lng": -2.4001,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 23",
+        "lat": 53.382629,
+        "lng": -2.400306,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 16",
-        "lat": 54.1095,
-        "lng": -1.5818,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 24",
+        "lat": 54.109752,
+        "lng": -1.581951,
+        "note": "採用截圖補充留言列出的更正座標；原清單座標為 54.11941,-1.578651。依鄰近位置對應原清單第 24 筆。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 17",
-        "lat": 54.9223,
-        "lng": -1.7236,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 25",
+        "lat": 54.920684,
+        "lng": -1.732883,
+        "note": "依本次截圖清單原順序。來源未提供地點正式名稱。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 18",
-        "lat": 53.3382,
-        "lng": -2.0544,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 26",
+        "lat": 53.338153,
+        "lng": -2.054825,
+        "note": "採用截圖補充留言列出的更正座標；原清單座標為 53.353815,-2.054405。依鄰近位置對應原清單第 26 筆。",
         "type": "additional",
         "coordinateStatus": "provided"
       },
       {
-        "name": "木守宮任務點 19",
-        "lat": 54.5516,
-        "lng": -5.6018,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
-        "type": "additional",
-        "coordinateStatus": "provided"
-      },
-      {
-        "name": "木守宮任務點 20",
-        "lat": 52.9377,
-        "lng": -3.0917,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
-        "type": "additional",
-        "coordinateStatus": "provided"
-      },
-      {
-        "name": "木守宮任務點 21",
-        "lat": 50.7913,
-        "lng": -3.4575,
-        "note": "依截圖原順序，來源未提供地點正式名稱。",
+        "name": "英國木守宮任務點 27",
+        "lat": 54.551647,
+        "lng": -5.602685,
+        "note": "採用截圖補充留言列出的更正座標；原清單座標為 54.568969,-5.6563385。依鄰近位置對應原清單第 27 筆。",
         "type": "additional",
         "coordinateStatus": "provided"
       }
     ],
     "locationStatus": "provided",
-    "specialRewards": [],
+    "specialRewards": [
+      {
+        "category": "其他",
+        "name": "高級對戰入場券（綠券）",
+        "shiny": null,
+        "note": "玩家貼文稱任務合計有 27 張；各任務獎勵分配未提供。"
+      },
+      {
+        "category": "其他",
+        "name": "寶芬",
+        "shiny": null,
+        "note": "玩家貼文列為任務獎勵，數量未提供。"
+      }
+    ],
     "details": [
-      "玩家留言稱到達一個地點，等地圖載入後即可換下一個地點。",
-      "截圖提供 21 個可辨識的座標。"
+      "先前玩家留言稱到達一個地點，等地圖載入後即可換下一個地點。",
+      "本次玩家貼文稱英國木守宮任務於 31/12 結束領取。",
+      "本次截圖清單提供 27 個座標，另有 4 個座標的補充更正。",
+      "作者在置頂回覆承認原座標清單有誤，並引用補充留言列出的正確座標。"
     ],
     "notes": [
-      "來源未提供地區、任務正式名稱、觸發條件、具體獎勵及活動日期。"
+      "來源為玩家分享與轉貼的 Pokémon GO × National Trust 宣傳圖。",
+      "採用補充留言的四個正確座標，按各自鄰近位置對應原清單第 18、24、26、27 筆；對應關係由本次整理判斷。",
+      "12/31 為來源所稱停止領取日期，領取後任務完成期限未提供。"
     ],
     "sources": [
       {
         "type": "user_provided",
         "url": null,
         "inboxItemId": "8910670e-a8a5-4140-b5b5-b33dcb189af8"
+      },
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "25731302-c25b-4d85-9451-802022848646"
+      },
+      {
+        "type": "user_provided",
+        "url": null,
+        "inboxItemId": "f168e75a-ef7d-408f-a3f3-a6eb32447e77"
       }
     ],
     "dataQuality": {
       "gpsStatus": "complete",
       "unresolved": [
-        "來源未提供活動日期；目前使用系統 7 天暫定期。",
-        "地區、任務正式名稱、觸發條件及獎勵未提供。"
+        "來源未提供開始日期；仍沿用首次收錄的暫定日 2026/12/6。",
+        "截止領取日期原文為 31/12，年份暫列 2026。",
+        "任務正式名稱、完整觸發流程、每日時段及領取後完成期限未提供。",
+        "寶芬數量及各任務獎勵分配未提供。"
       ]
     },
     "createdAt": "2026-12-06",
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-16"
   },
   {
     "schemaVersion": 2,

@@ -11,6 +11,12 @@
     }
   ],
   "sourceStatus": "pending",
-  "importStatus": "pending",
-  "uploadedAt": "2026-12-16T01:55:06.618000+00:00"
+  "importStatus": "processed",
+  "uploadedAt": "2026-12-16T01:55:06.618000+00:00",
+  "resolution": {
+    "action": "updated",
+    "eventId": "2026-treecko-task-location-list",
+    "resolvedAt": "2026-12-16",
+    "note": "補充截止領取日、英國地區及玩家所稱 27 張綠券與寶芬獎勵。"
+  }
 }
