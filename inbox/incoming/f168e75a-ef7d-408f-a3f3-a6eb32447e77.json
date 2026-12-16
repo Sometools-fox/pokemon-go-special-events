@@ -1,0 +1,16 @@
+{
+  "protocolVersion": 2,
+  "clientItemId": "f168e75a-ef7d-408f-a3f3-a6eb32447e77",
+  "createdAt": "2026-12-15T23:51:19.503643Z",
+  "type": "image",
+  "text": "",
+  "attachmentCount": 1,
+  "attachments": [
+    {
+      "storagePath": "collector/RsOP7DvENcWYv65xQ0FUQQmR7FA2/f168e75a-ef7d-408f-a3f3-a6eb32447e77/a083c847-d194-49cf-87a7-693181842a4c.png"
+    }
+  ],
+  "sourceStatus": "pending",
+  "importStatus": "pending",
+  "uploadedAt": "2026-12-16T01:55:07.742000+00:00"
+}
